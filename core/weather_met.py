@@ -23,7 +23,7 @@ STATE_DIR.mkdir(parents=True, exist_ok=True)
 # operator: the program's name, and (_contact) the config's operator_contact,
 # else the project's public page.
 IDENT = "Jarvis-assistant"
-_PROJECT_PAGE = "https://github.com/FatihMakes"
+_PROJECT_PAGE = "https://github.com/Botrix725/Jarvis-Mark-58"
 
 
 def user_tz() -> timezone:

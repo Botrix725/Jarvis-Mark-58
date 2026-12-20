@@ -1,13 +1,11 @@
-# ⚙️ MARK LVIII (58)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
+# Jarvis Mark 58 — Botrix Studios Edition
 
-> 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@FatihMakes)**
+**Customized by Botrix Studios** with HoloDesk, Globe and Satellite views, and the Machine Guard dashboard. See [LICENSE](LICENSE) for original credits and license terms.
 
 A real-time voice AI that can hear, see, speak, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
 
 ---
 
-**Jarvis Mark 58** is Botrix725's modified edition of FatihMakes' MARK LVIII. This edition adds HoloDesk, Globe and Satellite views, and the Machine Guard dashboard. See [LICENSE](LICENSE) for the original attribution and license.
 
 ## Quick Start
 
@@ -50,7 +48,7 @@ It **has a new face**. The HUD is one living screen: numbered panels wired to a 
 **Appearance** panel where the colour, background, motion, glow and every panel
 are yours to change, live.
 
-And it **runs the [Academy](https://whop.com/fatihmakes/products/fatihmakes-academy/)'s
+It **runs compatible third-party
 plugins unchanged** — the same file that runs in Torvis loads here, including **Face Lock**, which keeps the computer locked until it has
 seen you, with your own **PIN** as the way back in.
 
@@ -148,13 +146,8 @@ Core; a choice you already made is kept.
 
 ### 🧩 Academy plugins run here unchanged
 
-> 🎓 **The plugins are not in this repository.** WhatsApp, Telegram, Gmail and
-> Calendar control, the screen agent, Face Lock, Gesture Control, Holo Desk, Planet
-> Watch and the rest are given to members of the
-> **[FatihMakes Academy](https://whop.com/fatihmakes/products/fatihmakes-academy/)**.
-> Drop their files into `plugins/` and they run as they are.
+Drop compatible plugin files into `plugins/`.
 
-A plugin is written once and given to Academy members; the same file now loads in
 JARVIS. Instead of rewriting the plugins, JARVIS offers the modules they use —
 paths, sentences by key (`locales/`), cameras, input lock, a secret store, the
 installed-apps list, the user's region and language, MET Norway weather and more.
@@ -205,7 +198,6 @@ you.
 | 🛰️ Living HUD | Numbered panels wired to the centre, a dock of round buttons, one pop-up at a time fitted to the window |
 | 🌀 Arc Core | A new centrepiece — bearing scale, turning rings, CPU and memory arcs, radar sweep, a voice line that follows the real audio |
 | 🎨 Appearance Panel | Centre, colour, background, motion, glow, glass, parallax, scanlines and which panels show — applied live |
-| 🧩 Academy Plugins, Unchanged | The plugin file that runs in Torvis loads here as it is — plugins come with the [FatihMakes Academy](https://whop.com/fatihmakes/products/fatihmakes-academy/) |
 | 🔒 Face Lock & PIN | A plugin can lock the computer until it has seen you; your own PIN, kept only as a hash, unlocks it another way |
 | 🌦️ Real Weather | Numbers from MET Norway for any place, instead of a search page |
 | 🧵 Background Tasks | Long work runs beside the conversation — checkpointed every step, resumed after a restart, stopped, finished early or re-steered by voice |
@@ -1004,12 +996,6 @@ Mark LVIII/
 │   └── _template.py          # Copy this to write a new skill — one file, drop in, done
 │                             #   A file starting with _ is a shared driver, not a skill:
 │                             #   the loader skips it, and the skills beside it import it.
-│                             #   The plugins themselves — WhatsApp, Telegram, Gmail,
-│                             #   Calendar, Screen agent, Face Lock, Gesture Control,
-│                             #   Holo Desk, Planet Watch and more — are not in this
-│                             #   repository: they are given to FatihMakes Academy
-│                             #   members (link in "Academy plugins" above). Drop
-│                             #   their files in here and they run unchanged.
 ├── actions/                  # Bundled skills — each self-describes via a TOOL dict + handler
 │                             #   Everything here drives the COMPUTER, which is what decides
 │                             #   whether a new skill belongs in this folder at all.
@@ -1134,14 +1120,5 @@ Your voice is streamed to Google's Gemini Live API while a session is open; that
 Personal and non-commercial use only.
 Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**.
 
----
 
-## 👤 Connect with the Creator
-
-Engineered by a developer building a real-world JARVIS-style assistant.
-⭐ **Star the repository to support the journey to Mark 100.**
-
-| Platform | Link |
-| --- | --- |
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
+[Botrix Studios on GitHub](https://github.com/Botrix725)
